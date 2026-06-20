@@ -22,3 +22,10 @@ Interface claire avec une palette de couleurs douces, cartes arrondies et icône
 --> Projet académique
 
 Réalisé dans le cadre du module de développement mobile à la FSAC (Faculté des Sciences Ain Chock, Université Hassan II de Casablanca), en binôme.
+
+--> Configuration Firebase
+
+Ce projet utilise Firebase. Pour l'exécuter :
+1. Créez votre propre projet sur [Firebase Console](https://console.firebase.google.com)
+2. Ajoutez une application Android avec le package `com.example.myapp`
+3. Téléchargez votre `google-services.json` et placez-le dans `app/`
